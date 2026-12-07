@@ -3,11 +3,8 @@
  * Components never use raw colour values; they use the Tailwind utilities
  * mapped from these variables in index.css (e.g. bg-surface, text-muted).
  *
- * Palette: an Apple-inspired system. Near-white paper and graphite ink in light
- * mode, true black in dark mode, one clear blue accent for links and actions,
- * and a blue → violet → pink gradient reserved for a few highlighted words.
- * Text colours are checked against WCAG AA (4.5:1) on bg, surface and muted;
- * every gradient stop is ≥ 3:1 (large display text only).
+ * Warm paper and dark ink share electric-lime actions. Link and text accents
+ * use a darker olive on light surfaces for legibility.
  */
 
 :root {
@@ -19,35 +16,35 @@
 
 :root,
 [data-theme='light'] {
-  --bg: #fbfbfd;
+  --bg: #f4f3eb;
   --bg-elevated: #ffffff;
   --surface: #ffffff;
-  --surface-muted: #f5f5f7;
-  --fg: #1d1d1f;
+  --surface-muted: #efefe6;
+  --fg: #181b13;
   --fg-muted: #424245;
   --fg-subtle: #6e6e73;
   --border: rgb(0 0 0 / 0.08);
   --border-strong: rgb(0 0 0 / 0.14);
 
-  --accent: #0066cc;
-  --accent-soft: rgb(0 113 227 / 0.1);
-  --accent-fg: #ffffff;
-  --accent-button: #0071e3;
-  --accent-button-hover: #0077ed;
+  --accent: #4b5c0a;
+  --accent-soft: rgb(95 110 28 / 0.1);
+  --accent-fg: #151a03;
+  --accent-button: #d6ff00;
+  --accent-button-hover: #c2e832;
 
-  --gradient-text: linear-gradient(100deg, #0071e3 0%, #7c3aed 52%, #db2777 100%);
+  --gradient-text: linear-gradient(100deg, #526b0b 0%, #566c12 52%, #42552b 100%);
 
-  --inverse-bg: #1d1d1f;
-  --inverse-fg: #f5f5f7;
-  --inverse-accent: #2997ff; /* accent tuned for the dark inverse panel */
+  --inverse-bg: #181b13;
+  --inverse-fg: #efefe6;
+  --inverse-accent: #d6ff00; /* accent tuned for the dark inverse panel */
 
   --success: #1d7d46;
-  --ring: rgb(0 113 227 / 0.6);
+  --ring: rgb(95 110 28 / 0.6);
 
-  --nav-bg: rgb(251 251 253 / 0.85);
+  --nav-bg: rgb(244 243 235 / 0.85);
   --grid-line: rgb(0 0 0 / 0.04);
-  --glow-a: rgb(0 113 227 / 0.14);
-  --glow-b: rgb(219 39 119 / 0.1);
+  --glow-a: rgb(95 110 28 / 0.14);
+  --glow-b: rgb(102 116 74 / 0.1);
 
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.04);
   --shadow-md: 0 2px 6px rgb(0 0 0 / 0.04), 0 12px 32px -12px rgb(0 0 0 / 0.12);
@@ -55,35 +52,35 @@
 }
 
 [data-theme='dark'] {
-  --bg: #000000;
-  --bg-elevated: #0a0a0c;
-  --surface: #141416;
-  --surface-muted: #1c1c1e;
-  --fg: #f5f5f7;
+  --bg: #0b0d0a;
+  --bg-elevated: #11140f;
+  --surface: #181b15;
+  --surface-muted: #20251c;
+  --fg: #efefe6;
   --fg-muted: #a1a1a6;
   --fg-subtle: #86868b;
   --border: rgb(255 255 255 / 0.1);
   --border-strong: rgb(255 255 255 / 0.18);
 
-  --accent: #2997ff;
-  --accent-soft: rgb(41 151 255 / 0.14);
-  --accent-fg: #ffffff;
-  --accent-button: #0071e3;
-  --accent-button-hover: #0077ed;
+  --accent: #d6ff00;
+  --accent-soft: rgb(182 210 88 / 0.14);
+  --accent-fg: #151a03;
+  --accent-button: #d6ff00;
+  --accent-button-hover: #c2e832;
 
-  --gradient-text: linear-gradient(100deg, #2997ff 0%, #a78bfa 52%, #f472b6 100%);
+  --gradient-text: linear-gradient(100deg, #d6ff00 0%, #bad378 52%, #b5ca8d 100%);
 
-  --inverse-bg: #f5f5f7;
-  --inverse-fg: #1d1d1f;
-  --inverse-accent: #0066cc; /* accent tuned for the light inverse panel */
+  --inverse-bg: #efefe6;
+  --inverse-fg: #181b13;
+  --inverse-accent: #4b5c0a; /* accent tuned for the light inverse panel */
 
   --success: #30d158;
-  --ring: rgb(41 151 255 / 0.65);
+  --ring: rgb(182 210 88 / 0.65);
 
-  --nav-bg: rgb(22 22 23 / 0.85);
+  --nav-bg: rgb(13 16 11 / 0.85);
   --grid-line: rgb(255 255 255 / 0.05);
-  --glow-a: rgb(41 151 255 / 0.18);
-  --glow-b: rgb(167 139 250 / 0.14);
+  --glow-a: rgb(182 210 88 / 0.18);
+  --glow-b: rgb(141 155 117 / 0.14);
 
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.5);
   --shadow-md: 0 2px 6px rgb(0 0 0 / 0.4), 0 12px 32px -12px rgb(0 0 0 / 0.7);

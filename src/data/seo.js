@@ -5,7 +5,7 @@
  * This file is read at BUILD time by build/seo-plugin.js (in Node, not the
  * browser), so it must stay plain data with no browser-only APIs.
  *
- * Every statement restates the Oct 30 resume. Do not add ratings, reviews,
+ * Content follows the approved role-specific résumés. Do not add ratings, reviews,
  * certifications, endorsements, addresses or other unverified claims.
  *
  * The public domain is NOT hard-coded: set VITE_SITE_URL at build time
@@ -21,21 +21,22 @@ export const seo = {
   siteName: name,
   language: 'en',
   locale: 'en_IN',
-  title: `${name} | Full-Stack Developer | MERN Stack Engineer`,
+  title: `${name} | Full Stack Software Engineer in Pune`,
   // ~155 characters: fits in search result snippets without truncation.
   description:
-    'Full-stack MERN developer in Indore, India with 2+ years building production web apps: REST APIs, JWT/RBAC auth, payment integrations and React interfaces.',
+    'Full Stack Software Engineer in Pune, India with 2+ years building production web apps: REST APIs, JWT/RBAC auth, payment integrations and React interfaces.',
   author: name,
   // Kept short and specific; search engines ignore stuffed keyword lists.
   keywords: [
     name,
-    'Full-Stack Developer',
-    'MERN Stack Developer',
+    'Full Stack Software Engineer',
+    'React.js Frontend Engineer',
+    'Node.js Backend Engineer',
     'React.js',
     'Node.js',
     'Express.js',
     'MongoDB',
-    'Indore',
+    'Pune',
   ],
   // Social preview image, served from /public. 1200×630 is the shared
   // recommendation for Facebook, LinkedIn, WhatsApp and X large cards.
@@ -44,16 +45,16 @@ export const seo = {
     width: 1200,
     height: 630,
     type: 'image/jpeg',
-    alt: `${name}, Full-Stack MERN Developer: portrait with name and core technologies`,
+    alt: `${name}, Full Stack Software Engineer: portrait with name and core technologies`,
   },
   person: {
     name,
     alternateName: 'Shabda Sinha',
-    jobTitle: 'MERN Stack Developer',
+    jobTitle: 'Full Stack Software Engineer',
     description:
       'Full-stack developer with 2+ years of experience building and deploying web applications with MongoDB, Express.js, React.js and Node.js.',
     email: 'shabdasinha11@gmail.com',
-    homeLocation: 'Indore, Madhya Pradesh, India',
+    homeLocation: 'Pune, Maharashtra, India',
     alumniOf: education.entries.map((entry) => entry.institution),
     // Technologies listed on the resume.
     knowsAbout: [

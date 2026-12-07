@@ -9,7 +9,7 @@ const base =
 const variants = {
   // Apple-style blue pill for the main action (white on #0071e3 is 4.6:1).
   primary:
-    'bg-accent-button text-white shadow-card hover:bg-accent-button-hover hover:shadow-float',
+    'bg-accent-button text-[var(--accent-fg)] shadow-card hover:bg-accent-button-hover hover:shadow-float',
   secondary:
     'border border-line-strong bg-surface/70 text-fg shadow-soft backdrop-blur-sm hover:border-fg/25 hover:bg-surface',
   ghost: 'text-muted hover:bg-surface-muted hover:text-fg',

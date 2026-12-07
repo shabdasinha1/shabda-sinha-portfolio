@@ -1,97 +1,163 @@
-/**
- * Featured projects — facts from the Oct 30 resume only.
- *
- * - `problem` restates the need each project addressed, as described on the resume.
- * - `architecture` lists only technologies named for that project on the resume.
- *   It is rendered as a simplified diagram (captioned as such) instead of
- *   fabricated screenshots; it does not document the real system design.
- * - `links` is intentionally empty: no public repository or live URL is listed.
- *   Add { label, href, type: 'github' | 'live' } entries here when available.
- */
-export const projectsSection = {
-  index: '03',
-  eyebrow: 'Selected work',
-  title: "Products I've helped build.",
-  description:
-    'Three products from my resume, covering a SaaS platform, an analytics dashboard and an e‑commerce store.',
-};
-
 export const projects = [
   {
-    id: 'qa-preneur',
-    name: 'QA Preneur',
-    category: 'SaaS business platform',
+    id: 'simulator',
+    name: 'Cybersecurity Training & Assessment Simulator',
+    category: 'Offline assessment · Windows',
+    role: 'Independent full-stack delivery',
+    tags: ['Full Stack', 'Backend', 'Standalone'],
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JavaScript', 'REST APIs'],
     problem:
-      'A SaaS business needed one backend to serve both an admin web panel and a consumer mobile app, covering sign-in, validated data, notifications and payments.',
+      'A defence-sector client needed repeatable cybersecurity assessments on a Windows system without internet access.',
     description:
-      'I built the core backend for the platform: the REST APIs behind both the admin panel and the mobile application.',
-    contributions: [
-      'Built the core backend serving an admin web panel and a consumer mobile application.',
-      'Developed REST APIs for authentication, data validation and Firebase push notifications.',
-      'Integrated Razorpay through a unified payment API.',
+      'I took the application from client requirements through architecture, implementation, automated logic tests and local deployment on Windows.',
+    outcome: 'Delivered a complete standalone training and assessment application.',
+    scenes: [
+      {
+        title: 'Candidate interface',
+        text: 'React presents fictional communication scenarios and records responses within a candidate session.',
+      },
+      {
+        title: 'Assessment engine',
+        text: 'The local Express service chooses scenarios, randomizes the sequence and prevents repeats. The server evaluates responses and tracks response times.',
+      },
+      {
+        title: 'Consistent results',
+        text: 'MongoDB models link candidates, scenarios and assessments. Transaction workflows keep scoring and saved results consistent.',
+      },
+      {
+        title: 'Delivery',
+        text: 'I tested scenario selection and scoring logic, installed the application on Windows and handled the final client handover.',
+      },
     ],
-    highlight: { label: 'Highlight', text: 'Razorpay integrated through a single, unified payment API.' },
-    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Razorpay', 'Firebase'],
-    architecture: {
-      clients: [
-        { label: 'Admin web panel', icon: 'monitor' },
-        { label: 'Consumer mobile app', icon: 'smartphone' },
-      ],
-      core: { label: 'REST API', detail: 'Node.js · Express.js' },
-      services: [
-        { label: 'MongoDB', icon: 'database' },
-        { label: 'Razorpay', icon: 'payment' },
-        { label: 'Firebase', icon: 'bell' },
-      ],
-    },
-    links: [],
   },
   {
-    id: 'surveillance-analytics',
-    name: 'Surveillance Analytics Dashboard',
-    category: 'Analytics dashboard',
+    id: 'tradepulse',
+    name: 'TradePulse AI',
+    category: 'Corridor intelligence · SaaS',
+    role: 'Frontend engineering & API integration',
+    tags: ['Frontend', 'SaaS', 'Analytics'],
+    stack: ['React.js', 'Redux Toolkit', 'TanStack Query', 'Axios', 'Recharts', 'Vite', 'REST APIs'],
     problem:
-      'Business stakeholders needed a clear view of real-time camera activity, plus secure, temporary access to recorded video.',
+      'Businesses evaluating trade corridors needed a consistent view of shipping costs, exchange rates, products and suppliers.',
     description:
-      'An analytics dashboard that turns camera activity into interactive Chart.js reports, backed by a secure media workflow on AWS S3.',
-    contributions: [
-      'Built an analytics dashboard that visualises real-time camera activity with interactive Chart.js reports for business stakeholders.',
-      'Implemented an AWS S3 pre-signed URL workflow for secure, temporary access to video recordings and downloads.',
+      'I developed the React dashboards, shared filtering model and client-side integrations across independently deployed services.',
+    outcome:
+      'Delivered connected analytics and administrative workflows and contributed to the handover of an 18-repository system.',
+    scenes: [
+      {
+        title: 'Shared filters',
+        text: 'Redux Toolkit holds corridor, product and date selections so dashboard panels can respond to the same business question.',
+      },
+      {
+        title: 'Server state',
+        text: 'TanStack Query caches service responses and deduplicates requests. A shared Axios layer connects analytics, supplier and scheduler services.',
+      },
+      {
+        title: 'Intelligence views',
+        text: 'Reusable Recharts components present historical trends alongside product intelligence and supplier management interfaces.',
+      },
+      {
+        title: 'Technical handover',
+        text: 'I documented service integrations and frontend workflows for the wider engineering team. My ownership covered frontend and integration work.',
+      },
     ],
-    highlight: { label: 'Highlight', text: 'Secure, temporary access to recordings and downloads through AWS S3 pre-signed URLs.' },
-    stack: ['React.js', 'Node.js', 'Express.js', 'REST APIs', 'AWS S3', 'Chart.js'],
-    architecture: {
-      clients: [{ label: 'React dashboard', icon: 'chart' }],
-      core: { label: 'REST API', detail: 'Node.js · Express.js' },
-      services: [
-        { label: 'AWS S3', icon: 'storage' },
-        { label: 'Pre-signed URLs', icon: 'lock' },
-      ],
-    },
-    links: [],
   },
   {
     id: 'fortitude-fashion',
     name: 'Fortitude Fashion',
-    category: 'E-commerce platform',
-    problem:
-      'An online fashion store needed a storefront for shoppers and an admin portal that non-technical staff could use to manage products and inventory.',
-    description:
-      'A full-stack e-commerce storefront and admin portal with inventory management.',
-    contributions: [
-      'Developed the full-stack storefront and admin portal.',
-      'Built inventory management that lets non-technical admins manage 100+ products.',
+    category: 'E-commerce · Content management',
+    role: 'Full-stack engineering',
+    tags: ['Full Stack', 'E-Commerce'],
+    stack: ['React.js', 'React Router', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'WebP'],
+    problem: 'Store staff needed to update a growing fashion catalogue without editing hardcoded pages.',
+    description: 'I connected storefront and protected admin routes to catalogue, gallery and category APIs.',
+    outcome: 'Administrators can maintain a catalogue of 100+ products.',
+    scenes: [
+      {
+        title: 'Catalogue model',
+        text: 'Mongoose schemas link products to categories. Unique indexes and protected category deletion guard catalogue relationships.',
+      },
+      {
+        title: 'Storefront delivery',
+        text: 'Search, filters and pagination support catalogue browsing. Route splitting, lazy loading and WebP images reduce unnecessary downloads.',
+      },
     ],
-    highlight: { label: 'Highlight', text: 'Enables non-technical admins to manage 100+ products.' },
-    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
-    architecture: {
-      clients: [
-        { label: 'Storefront', icon: 'store' },
-        { label: 'Admin portal', icon: 'layout' },
-      ],
-      core: { label: 'REST API', detail: 'Node.js · Express.js' },
-      services: [{ label: 'MongoDB', icon: 'database' }],
-    },
-    links: [],
+  },
+  {
+    id: 'qa-preneur',
+    name: 'QA Preneur',
+    category: 'SaaS · Business operations',
+    role: 'Backend services & integrations',
+    tags: ['Backend', 'SaaS'],
+    stack: [
+      'React.js',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Razorpay',
+      'Firebase',
+      'Socket.IO',
+      'WebSockets',
+    ],
+    problem:
+      'An admin dashboard and consumer mobile app needed consistent authentication, payments and notifications.',
+    description: 'I developed validated APIs and reusable services for both clients.',
+    outcome: 'A unified API supports Razorpay payments across client workflows.',
+    scenes: [
+      {
+        title: 'Shared services',
+        text: 'Authentication, authorization, request validation and centralized error handling support the admin and mobile clients.',
+      },
+      {
+        title: 'Payment updates',
+        text: 'Socket.IO and WebSockets deliver payment-related updates. Firebase supports push notifications.',
+      },
+    ],
+  },
+  {
+    id: 'surveillance-analytics',
+    name: 'Surveillance Analytics & Video Intelligence Dashboard',
+    category: 'Analytics · Secure media',
+    role: 'Dashboard development & media integration',
+    tags: ['Frontend', 'Analytics', 'Backend'],
+    stack: ['React.js', 'Chart.js', 'REST APIs', 'AWS S3', 'Node.js', 'Express.js'],
+    problem:
+      'Analysts needed to explore processed activity by camera and date, then access the corresponding recordings.',
+    description: 'I worked with the AI/ML team to present processed data in interactive reports.',
+    outcome: 'Users can filter activity and access recordings through time-limited links.',
+    scenes: [
+      {
+        title: 'Reporting',
+        text: 'Chart.js visualizes camera-wise and date-wise activity from processed API data.',
+      },
+      {
+        title: 'Media access',
+        text: 'The frontend requests a pre-signed S3 URL through the backend for temporary viewing or download.',
+      },
+    ],
+  },
+  {
+    id: 'lead-angel',
+    name: 'Lead Angel',
+    category: 'Graphical reporting',
+    role: 'Analytics interfaces',
+    tags: ['Frontend', 'Analytics'],
+    stack: [],
+    problem: 'The client needed activity data presented as graphical reports.',
+    description: 'I developed dynamic analytics dashboards and graphical reporting.',
+    outcome: 'Received client appreciation for the visualization and reporting work.',
+    scenes: [],
+  },
+  {
+    id: 'robotronix',
+    name: 'Robotronix Official Website',
+    category: 'Company website',
+    role: 'End-to-end delivery',
+    tags: ['Frontend'],
+    stack: [],
+    problem: 'Robotronix needed its official web presence developed and delivered.',
+    description: 'I led the development and delivery of the official company website.',
+    outcome: 'Completed the company website from development through delivery.',
+    scenes: [],
   },
 ];

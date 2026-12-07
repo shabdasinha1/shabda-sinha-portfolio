@@ -3,7 +3,10 @@ import { useTheme } from '../../../hooks/useTheme';
 import { BRAND_GRADIENT } from '../../../utils/brand';
 import { cn } from '../../../utils/cn';
 import { whenSettled } from '../../../utils/whenSettled';
-import Aurora from '../../reactbits/Aurora';
+import { lazy, Suspense } from 'react';
+import { useFinePointer } from '../../../hooks/useFinePointer';
+import { useMotionEnabled } from '../../../hooks/useMotionEnabled';
+const Aurora = lazy(() => import('../../reactbits/Aurora'));
 
 /**
  * Decorative hero background:
@@ -16,6 +19,8 @@ import Aurora from '../../reactbits/Aurora';
  */
 export function HeroBackdrop() {
   const { theme } = useTheme();
+  const motion = useMotionEnabled();
+  const fine = useFinePointer();
   const light = theme === 'light';
   const [auroraReady, setAuroraReady] = useState(false);
   const [auroraVisible, setAuroraVisible] = useState(false);
@@ -42,17 +47,19 @@ export function HeroBackdrop() {
           auroraVisible && 'opacity-100',
         )}
       >
-        {auroraReady && (
-          <Aurora
-            colorStops={BRAND_GRADIENT[theme]}
-            lightMode={light}
-            opacity={light ? 0.4 : 0.38}
-            amplitude={1.1}
-            blend={0.6}
-            height={0.5}
-            speed={0.6}
-            layers={2}
-          />
+        {motion && fine && auroraReady && (
+          <Suspense fallback={null}>
+            <Aurora
+              colorStops={BRAND_GRADIENT[theme]}
+              lightMode={light}
+              opacity={light ? 0.12 : 0.16}
+              amplitude={1.1}
+              blend={0.6}
+              height={0.5}
+              speed={0.6}
+              layers={2}
+            />
+          </Suspense>
         )}
       </div>
 

@@ -48,7 +48,7 @@ export function MobileMenu({ id, open, activeId, onClose }) {
             key="backdrop"
             aria-hidden="true"
             onClick={() => onClose()}
-            className="fixed inset-0 -z-10 bg-bg/60 backdrop-blur-sm md:hidden"
+            className="fixed inset-0 -z-10 bg-bg/60 backdrop-blur-sm lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -62,7 +62,7 @@ export function MobileMenu({ id, open, activeId, onClose }) {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="mx-auto mt-2 w-full origin-top overflow-hidden rounded-3xl border border-line bg-bg-elevated/95 p-2 shadow-float backdrop-blur-2xl md:hidden"
+            className="mx-auto mt-2 w-full max-h-[calc(100dvh-4.5rem)] origin-top overflow-y-auto rounded-3xl border border-line bg-bg-elevated/95 p-2 shadow-float backdrop-blur-2xl lg:hidden"
           >
             <ul className="flex flex-col">
               {navItems.map(({ id: sectionId, label }, index) => {

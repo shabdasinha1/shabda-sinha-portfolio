@@ -10,7 +10,7 @@ import { useEffect } from 'react';
  */
 export function useInitialHashScroll() {
   useEffect(() => {
-    const id = decodeURIComponent(window.location.hash.slice(1));
+    const id = window.location.hash.slice(1);
     if (!id) return undefined;
     const frame = requestAnimationFrame(() => {
       document.getElementById(id)?.scrollIntoView({ behavior: 'instant', block: 'start' });

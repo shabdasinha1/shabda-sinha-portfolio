@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { useTheme } from '../../../hooks/useTheme';
+import { useMotionEnabled } from '../../../hooks/useMotionEnabled';
 import { BRAND_GRADIENT } from '../../../utils/brand';
 
 // Raw WebGL2 physics; its chunk is fetched only when Contact is about to scroll into view.
@@ -11,6 +12,7 @@ const Ballpit = lazy(() => import('../../reactbits/Ballpit'));
  * and tossed. It has its own area so it never sits behind text. Decorative.
  */
 export function ContactPlayground() {
+  const motion = useMotionEnabled();
   const ref = useRef(null);
   const [near, setNear] = useState(false);
   const { theme } = useTheme();
@@ -31,7 +33,7 @@ export function ContactPlayground() {
       aria-hidden="true"
       className="relative mt-12 h-48 overflow-hidden rounded-3xl border border-current/10 bg-current/[0.04] sm:h-64"
     >
-      {near && (
+      {near && motion && (
         <Suspense fallback={null}>
           <Ballpit
             count={70}
@@ -47,7 +49,7 @@ export function ContactPlayground() {
         </Suspense>
       )}
       <p className="pointer-events-none absolute top-3 left-4 font-mono text-[0.7rem] tracking-[0.14em] uppercase opacity-60">
-        Playground · toss them around
+        {motion ? 'Playground · toss them around' : 'Motion playground paused · reduced motion'}
       </p>
     </div>
   );

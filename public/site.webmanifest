@@ -1,12 +1,12 @@
 {
-  "name": "Shabda Kumar Sinha | Full-Stack Developer",
+  "name": "Shabda Kumar Sinha | Full Stack Software Engineer",
   "short_name": "Shabda Sinha",
-  "description": "Portfolio of Shabda Kumar Sinha, Full-Stack MERN Developer.",
+  "description": "Portfolio of Shabda Kumar Sinha, Full Stack Software Engineer.",
   "start_url": "./",
   "scope": "./",
   "display": "browser",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#0b0d0a",
+  "theme_color": "#0b0d0a",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },

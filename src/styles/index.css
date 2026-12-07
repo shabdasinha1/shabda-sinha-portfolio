@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @import './tokens.css';
+@import './studio.css';
 
 /* Dark mode is driven by the data-theme attribute on <html>, not the media query,
    so the user's explicit choice always wins. */

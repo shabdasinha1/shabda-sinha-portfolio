@@ -1,23 +1,22 @@
 /**
  * About section content.
- * Source of truth: "Shabda Sinha Resume.pdf" (Oct 30). Every statement below
- * restates something on the resume; do not add claims that are not there.
+ * Content follows the approved role-specific résumés and professional knowledge base.
  */
 export const about = {
   index: '01',
   eyebrow: 'About',
-  title: 'A full-stack developer with a backend-first mindset.',
-  lead: 'I build and deploy full-stack web applications with MongoDB, Express.js, React.js and Node.js — and I care most about the parts that keep them secure and reliable in production.',
+  title: 'From requirements to release.',
+  lead: 'I’m a software engineer in Pune. I build the interfaces people work in and the services that keep their data consistent.',
   paragraphs: [
     'Across 2+ years at Robotronix Engineering Tech, I delivered 8+ production applications and 100+ RESTful APIs across SaaS, e-commerce and analytics products, taking features from requirements gathering through to production deployment.',
-    'My strongest work sits in the backend: JWT authentication with refresh tokens, role-based access control, reusable payment gateway modules, AWS S3 storage and MongoDB query optimisation. On the frontend, I build responsive React interfaces and Chart.js dashboards that make that data useful.',
+    'For a defence-sector client, I independently took an offline assessment simulator from the first requirements discussion to a working Windows installation. For TradePulse AI, I worked across service boundaries to bring corridor analytics into one React dashboard.',
     'I work well in Agile teams, take code reviews seriously and enjoy teaching — I have mentored junior developers and run frontend workshops for engineering students.',
   ],
   facts: [
-    { id: 'location', label: 'Based in', value: 'Indore, Madhya Pradesh, India' },
-    { id: 'experience', label: 'Experience', value: '2+ years · MERN stack' },
+    { id: 'location', label: 'Based in', value: 'Pune, Maharashtra, India' },
+    { id: 'experience', label: 'Experience', value: '2+ years · including a full-time internship' },
     { id: 'education', label: 'Education', value: 'B.Tech, Information Technology' },
-    { id: 'availability', label: 'Availability', value: 'Immediate joiner · Open to relocation' },
+    { id: 'availability', label: 'Availability', value: 'Immediate joiner · Remote or relocation' },
   ],
   focusAreas: [
     {

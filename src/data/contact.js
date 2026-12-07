@@ -11,7 +11,7 @@ export const contact = {
     tail: 'together.',
   },
   description:
-    "I'm open to full-time roles and freelance collaborations on web applications. Email is the quickest way to reach me.",
+    "I'm open to full-time engineering roles, remote work and relocation. Email is the quickest way to reach me.",
   emailSubject: 'Hello Shabda, let us talk',
-  notes: ['Immediate joiner', 'Open to relocation', 'Indore, India'],
+  notes: ['Immediate joiner', 'Open to relocation', 'Pune, India'],
 };

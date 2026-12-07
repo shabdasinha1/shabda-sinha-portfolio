@@ -1,47 +1,87 @@
-import { skillGroups, skillsSection } from '../../../data/skills';
-import { Reveal, RevealGroup, RevealItem } from '../../common/Reveal';
+import { useEffect, useState } from 'react';
+import { skillCategories } from '../../../data/skills';
+import { projects } from '../../../data/projects';
 import { Section } from '../../common/Section';
-import { SectionHeader } from '../../common/SectionHeader';
-import { TechList } from '../../common/TechList';
-import { SkillGroup } from './SkillGroup';
-
-// Bento layout on large screens: three groups on the first row, two wider ones below.
-const SPANS = ['lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-3', 'lg:col-span-3'];
 
 export function Skills() {
+  const [category, setCategory] = useState('All');
+  const [search, setSearch] = useState('');
+  const [skill, setSkill] = useState(null);
+  useEffect(() => {
+    const select = (e) => {
+      setCategory('All');
+      setSearch(e.detail);
+      setSkill(e.detail);
+    };
+    window.addEventListener('portfolio-skill', select);
+    return () => window.removeEventListener('portfolio-skill', select);
+  }, []);
+  const evidence = skill ? projects.filter((p) => p.stack.includes(skill)) : [];
+  const visible = Object.entries(skillCategories)
+    .filter(([name]) => category === 'All' || category === name)
+    .map(([name, items]) => [
+      name,
+      items.filter((item) => item.toLowerCase().includes(search.trim().toLowerCase())),
+    ])
+    .filter(([, items]) => items.length);
   return (
-    <Section id="skills" labelledBy="skills-title" tone="muted">
-      <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-        <SectionHeader
-          index={skillsSection.index}
-          eyebrow={skillsSection.eyebrow}
-          title={skillsSection.title}
-          titleId="skills-title"
-          description={skillsSection.description}
+    <Section id="skills" labelledBy="skills-title">
+      <p className="folio-label">Technology stack</p>
+      <h2 id="skills-title" className="chapter-heading">
+        Tools of the trade.
+      </h2>
+      <div className="stack-controls">
+        <input
+          aria-label="Search technologies"
+          placeholder="Search technologies…"
+          type="search"
+          value={search}
+          onChange={(e) => {
+            setSearch(e.target.value);
+            setSkill(null);
+          }}
         />
-        <Reveal className="flex flex-col gap-3 lg:items-end">
-          <p className="eyebrow">Languages</p>
-          <TechList items={skillsSection.languages} label="Programming languages" variant="pill" />
-        </Reveal>
+        <select
+          aria-label="Technology category"
+          value={category}
+          onChange={(e) => {
+            setCategory(e.target.value);
+            setSkill(null);
+          }}
+        >
+          {['All', ...Object.keys(skillCategories)].map((c) => (
+            <option key={c}>{c}</option>
+          ))}
+        </select>
       </div>
-
-      {/* Bento grid of glowing cards (React Bits SpotlightCard via GlowCard). */}
-      <RevealGroup
-        as="ul"
-        gap={0.07}
-        className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-6"
-        aria-label="Skill groups"
-      >
-        {skillGroups.map((group, i) => (
-          <RevealItem
-            as="li"
-            key={group.id}
-            className={`${SPANS[i]} ${i === skillGroups.length - 1 ? 'sm:col-span-2' : ''}`}
-          >
-            <SkillGroup {...group} />
-          </RevealItem>
-        ))}
-      </RevealGroup>
+      {visible.map(([name, items]) => (
+        <div key={name} className="skill-row">
+          <h3>{name}</h3>
+          <div className="filter-row">
+            {items.map((item) => (
+              <button key={item} aria-pressed={skill === item} onClick={() => setSkill(item)}>
+                {item}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+      {!visible.length && <p role="status">No matching technologies.</p>}
+      {skill && (
+        <aside className="skill-evidence" aria-live="polite">
+          <strong>{skill}</strong>
+          <p>
+            {evidence.length
+              ? 'Used in these professional projects.'
+              : 'Listed in my professional experience.'}
+          </p>
+          {evidence.map((p) => (
+            <a key={p.id} href={'#work-' + p.id}>
+              {p.name} ↗{' '}
+            </a>
+          ))}
+        </aside>
+      )}
     </Section>
   );
 }

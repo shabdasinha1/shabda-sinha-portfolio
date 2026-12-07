@@ -10,6 +10,7 @@ import { ScrollProgress } from '../common/ScrollProgress';
 import { ThemeToggle } from '../common/ThemeToggle';
 import { MenuButton } from './MenuButton';
 import { MobileMenu } from './MobileMenu';
+import { CommandPalette } from './CommandPalette';
 import { NavLinks } from './NavLinks';
 import { cn } from '../../utils/cn';
 
@@ -37,7 +38,7 @@ export function Navbar({ menuOpen, setMenuOpen }) {
 
   // Close the mobile menu if the viewport grows to desktop size.
   useEffect(() => {
-    const media = window.matchMedia('(min-width: 768px)');
+    const media = window.matchMedia('(min-width: 1024px)');
     const onChange = (e) => e.matches && setMenuOpen(false);
     media.addEventListener('change', onChange);
     return () => media.removeEventListener('change', onChange);
@@ -60,14 +61,15 @@ export function Navbar({ menuOpen, setMenuOpen }) {
         <Container className="flex h-14 items-center justify-between gap-3">
           <Logo onClick={() => closeMenu()} />
 
-          <nav aria-label="Primary" className="hidden md:block">
+          <nav aria-label="Primary" className="hidden lg:block">
             <NavLinks activeId={activeId} />
           </nav>
 
           <div className="flex items-center gap-2">
+            {!menuOpen && <CommandPalette />}
             <ThemeToggle />
-            <ResumeButton />
-            <span ref={menuButtonRef} className="md:hidden">
+            <ResumeButton onClick={() => closeMenu()} />
+            <span ref={menuButtonRef} className="lg:hidden">
               <MenuButton
                 open={menuOpen}
                 controls={MOBILE_MENU_ID}

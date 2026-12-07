@@ -1,5 +1,5 @@
 /**
- * Professional experience — verbatim facts from the Oct 30 resume.
+ * Professional experience — based on the approved role-specific résumés.
  * Both roles were at the same company, so they are grouped under it.
  */
 export const experience = {
@@ -7,11 +7,11 @@ export const experience = {
   eyebrow: 'Experience',
   title: 'Where I have shipped production software.',
   description:
-    'More than two years at one company, from intern to Junior Software Engineer, building APIs, integrations and full-stack features for live client products.',
+    'More than two years at one company, from intern to Junior Software Developer, building APIs, integrations and full-stack features for live client products.',
   company: {
     name: 'Robotronix Engineering Tech Pvt. Ltd.',
     period: 'Jul 2024 – Oct 2026',
-    summary: 'SaaS, e-commerce and analytics products for web and mobile.',
+    summary: 'Indore · SaaS, e-commerce, analytics and standalone software.',
   },
   // Numbers stated on the resume.
   metrics: [
@@ -22,14 +22,15 @@ export const experience = {
   roles: [
     {
       id: 'junior-swe',
-      title: 'Junior Software Engineer',
+      title: 'Junior Software Developer',
       subtitle: 'MERN Stack Developer',
       period: 'Jan 2025 – Oct 2026',
       highlights: [
+        'Independently delivered an offline Windows assessment simulator and integrated distributed services for TradePulse AI.',
         'Built and deployed 100+ RESTful APIs with Node.js and Express.js, powering 8+ production web and mobile applications across SaaS, e-commerce and analytics domains.',
         'Implemented authentication and authorisation using JWT, refresh tokens and role-based access control (RBAC) to protect user data and admin features.',
         'Designed reusable payment gateway modules for Razorpay and Easebuzz, standardising checkout and billing flows across multiple products.',
-        'Optimised MongoDB queries and API endpoints, reducing query latency and improving overall application throughput.',
+        'Optimised MongoDB queries and API endpoints, using indexes and aggregation pipelines for reporting and structured API responses.',
         'Configured AWS S3 storage with pre-signed URLs for secure, time-limited media access, and integrated Firebase push notifications for real-time alerts.',
         'Worked in Agile sprints with cross-functional teams, taking features from requirements gathering to production deployment.',
         'Mentored 2 junior developers through code reviews and led end-to-end development of the official Robotronix company website.',
@@ -50,7 +51,9 @@ export const experience = {
   ],
   recognition: [
     {
-      id: 'lead-angel',
+      id: 'delivery', text: 'Independently delivered an offline simulator for a defence-sector client.' },
+    { id: 'mentoring', text: 'Mentored two junior developers through code reviews.' },
+    { id: 'lead-angel',
       text: 'Received client appreciation for dynamic analytics dashboards and graphical reporting built for the Lead Angel project.',
     },
     {

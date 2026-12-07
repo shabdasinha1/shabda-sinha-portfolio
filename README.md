@@ -1,13 +1,8 @@
-# Shabda Kumar Sinha — Developer Portfolio
+# Shabda Kumar Sinha — Software Engineering Portfolio
 
-Personal portfolio of **Shabda Kumar Sinha**, Full-Stack MERN Developer based in Indore, India.
-A fast, accessible single-page site built with React, Vite, JavaScript, Tailwind CSS, Motion,
-[React Bits](https://reactbits.dev) and Three.js,
-deployed as static files to GitHub Pages with GitHub Actions. There is no backend.
+Full Stack Software Engineer based in Pune, India. I build React interfaces, Node.js services and standalone software. This portfolio covers seven professional projects, including an independently delivered offline assessment simulator and the frontend and service integrations for TradePulse AI.
 
-All professional content comes from my résumé
-([`public/Shabda_Kumar_Sinha_Resume.pdf`](public/Shabda_Kumar_Sinha_Resume.pdf))
-and is kept in plain data files under [`src/data/`](src/data).
+[Live portfolio](https://shabdasinha1.github.io/shabda-sinha-portfolio/) · [Recruiter hub](https://shabdasinha1.github.io/shabda-sinha-portfolio/#recruiter) · [Release testing](PORTFOLIO_TEST_REPORT.md)
 
 ## Preview
 
@@ -35,36 +30,18 @@ More screenshots (desktop, tablet and mobile, both themes) are in
 | Quality | ESLint 10 |
 | Hosting | GitHub Pages, deployed by GitHub Actions |
 
-## Key features
+## Portfolio experience
 
-- **Sections:** hero, about, experience timeline, project case studies with system diagrams,
-  grouped skills, education and contact.
-- **Dark and light themes:** follows the system setting on the first visit, remembers the
-  visitor's choice, and never flashes the wrong theme on load.
-- **Responsive:** checked at 320, 375, 430, 768, 1024, 1280, 1440 and 1920 px wide.
-- **Accessible:** semantic landmarks, skip link, full keyboard support, visible focus rings,
-  WCAG AA colour contrast in both themes (measured on the rendered pixels, including over the
-  aurora), touch targets of at least 24 px, and an accessible mobile menu. Decorative 3D and
-  WebGL effects are hidden from screen readers.
-- **3D and interactive extras (React Bits):** a Three.js ID badge on a lanyard that you can
-  grab and fling, a WebGL aurora behind the hero, a "full-stack / MERN stack" rotating title,
-  gradient headline text, magnetic buttons, cursor-lit cards, a scroll-driven tech marquee,
-  blur-in section titles, click sparks and a ball-pit playground in the contact section.
-- **Apple-style motion:** a hero that recedes as you scroll, a portrait showcase that tilts up
-  into place, a statement whose words light up as you read, a timeline that fills with scroll,
-  count-up numbers, blur-in reveals and a scroll-progress line. All scroll effects are
-  spring-smoothed; pointer effects are off on touch screens, and every movement is disabled
-  when the system asks for reduced motion.
-- **Performance:** lightweight Motion bundle, resized portrait, preloaded main font,
-  metric-matched fallback font (no layout shift), and long-term caching of built assets.
-  The heavy effects never block the first paint: the Three.js badge (~140 KB gzipped) is a
-  separate chunk loaded only after the page has settled, the aurora starts after the hero
-  entrance, and the ball pit loads only when the contact section is near. Without WebGL2 the
-  portrait and CSS backgrounds are shown instead.
-- **SEO and sharing:** meta and Open Graph / X card tags, JSON-LD structured data (Person and
-  WebSite), a 1200×630 social preview image, `robots.txt`, `sitemap.xml` and app icons.
-- **Production hardening:** strict hash-based Content-Security-Policy, referrer policy, and a
-  real 404 page.
+- An editorial split-screen hero pairs a responsive monochrome portrait with five verified professional metrics. Visitors can activate the draggable Three.js badge on supported devices.
+- Project filters lead into seven case studies. The flagship studies pair a sticky illustration with scroll-linked explanations. On phones the material reads vertically. Both flagship previews include selectable sample views.
+- Six expertise areas link to project evidence. The architecture playground walks through five simplified workflows. The technology index supports category filters, search and project lookup.
+- The recruiter hub pairs each role with relevant projects and both approved PDFs. Each document has a browser preview and a download link. PDFs load on request.
+- Search with Ctrl+K or Cmd+K. The palette includes sections, projects, skills, résumés, contacts and theme switching. Native dialogs manage modal keyboard navigation. Escape closes them and restores focus.
+- The theme bootstrap, persistent preference, skip link, mobile navigation, contact clipboard action, progress indicator, technology marquee and contact ball pit remain part of the application.
+
+## Motion and performance
+
+Native scrolling drives Motion values, timeline progress and in-view effects. Pointer tilt uses springs. An intersection observer updates the active chapter in each flagship case study. Reduced motion preserves the narrative and portrait while omitting decorative WebGL scenes. The aurora loads separately for fine-pointer devices, the badge loads on activation, and the ball pit waits until the visitor approaches Contact. Case study and architecture modules load on demand. Global color, motion and typography rules live in `src/styles/`.
 
 ## Project structure
 
@@ -218,11 +195,19 @@ HTML instead (see [`build/seo-plugin.js`](build/seo-plugin.js)):
 
 | To change… | Edit |
 |---|---|
-| Name, role, hero text, résumé file | [`src/data/profile.js`](src/data/profile.js) |
+| Name, primary role, location and impact metrics | [`src/data/profile.js`](src/data/profile.js) |
 | About, experience, projects, skills, education, contact | the matching file in [`src/data/`](src/data) |
 | Social links | [`src/data/socials.js`](src/data/socials.js) |
 | Page title, description, structured data | [`src/data/seo.js`](src/data/seo.js) |
 | Colours, shadows, spacing tokens | [`src/styles/tokens.css`](src/styles/tokens.css) |
+
+### Projects and résumés
+
+Edit `src/data/projects.js` for categories, role, contributions, outcome, stack and narrative scenes. Keep project IDs stable for case-study links. Add verified public links using `links: [{ label, href, type }]`. Confidential work uses original illustrative SVGs and synthetic data. Publish only authorized project imagery.
+
+Update `src/data/engineering.js` for expertise and architecture examples and `src/data/skills.js` for the searchable inventory. Role-specific summaries, relevant project IDs and document paths are in `src/data/recruiter.js`. Replace the approved PDFs under `public/resumes/`, verify their page counts and update the corresponding records. Also replace `public/Shabda_Kumar_Sinha_Resume.pdf` with the detailed full-stack version to maintain older links.
+
+Capture screenshots from the production preview after fonts and transitions settle. The current gallery includes both hero themes on desktop, tablet and phone, the mobile menu, projects, an open case study, architecture explorer and recruiter hub. See [the gallery](docs/screenshots/current).
 
 ### Regenerating brand images
 

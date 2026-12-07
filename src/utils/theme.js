@@ -39,7 +39,7 @@ export function getDocumentTheme() {
 }
 
 // Page background per theme (matches --bg in tokens.css), used for the browser UI colour.
-const THEME_COLORS = { light: '#fbfbfd', dark: '#000000' };
+const THEME_COLORS = { light: '#f4f3eb', dark: '#0b0d0a' };
 
 export function applyTheme(theme) {
   const root = document.documentElement;

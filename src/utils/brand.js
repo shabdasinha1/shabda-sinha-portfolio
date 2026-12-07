@@ -1,15 +1,5 @@
-/**
- * Brand gradient colours per theme, for components that need real colour values
- * (canvas / WebGL can't read CSS variables). Keep in sync with --gradient-text
- * in src/styles/tokens.css.
- */
 export const BRAND_GRADIENT = {
-  light: ['#0071e3', '#7c3aed', '#db2777'],
-  dark: ['#2997ff', '#a78bfa', '#f472b6'],
+  light: ['#485700', '#65733c', '#3d5425'],
+  dark: ['#d6ff00', '#a6bf5f', '#c1ce9b'],
 };
-
-/** Accent colour per theme (matches --accent in tokens.css). */
-export const BRAND_ACCENT = {
-  light: '#0066cc',
-  dark: '#2997ff',
-};
+export const BRAND_ACCENT = {light:'#485700', dark:'#d6ff00'};
