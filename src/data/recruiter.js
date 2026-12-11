@@ -29,8 +29,7 @@ export const roles = records.map(([name, stem, summary, stack, projects]) => {
     stack,
     projects,
     documents: [
-      { label: 'One-page resume', pages: 1, href: prefix + '_One_Page.pdf' },
-      { label: 'Detailed resume', pages: 2, href: prefix + '_Resume.pdf' },
+      { label: 'Resume', pages: 2, href: prefix + '_Resume.pdf' },
     ],
   };
 });

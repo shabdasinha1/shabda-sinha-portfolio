@@ -205,7 +205,7 @@ HTML instead (see [`build/seo-plugin.js`](build/seo-plugin.js)):
 
 Edit `src/data/projects.js` for categories, role, contributions, outcome, stack and narrative scenes. Keep project IDs stable for case-study links. Add verified public links using `links: [{ label, href, type }]`. Confidential work uses original illustrative SVGs and synthetic data. Publish only authorized project imagery.
 
-Update `src/data/engineering.js` for expertise and architecture examples and `src/data/skills.js` for the searchable inventory. Role-specific summaries, relevant project IDs and document paths are in `src/data/recruiter.js`. Replace the approved PDFs under `public/resumes/`, verify their page counts and update the corresponding records. Also replace `public/Shabda_Kumar_Sinha_Resume.pdf` with the detailed full-stack version to maintain older links.
+Update `src/data/engineering.js` for expertise and architecture examples and `src/data/skills.js` for the searchable inventory. Role-specific summaries, relevant project IDs and document paths are in `src/data/recruiter.js`. Replace the approved PDFs under `public/resumes/`, verify their page counts and update the corresponding records. Also replace `public/Shabda_Kumar_Sinha_Resume.pdf` with the full-stack version to maintain older links.
 
 Capture screenshots from the production preview after fonts and transitions settle. The current gallery includes both hero themes on desktop, tablet and phone, the mobile menu, projects, an open case study, architecture explorer and recruiter hub. See [the gallery](docs/screenshots/current).
 
