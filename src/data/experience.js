@@ -1,5 +1,5 @@
 /**
- * Professional experience — based on the approved role-specific résumés.
+ * Professional experience — based on the approved role-specific resumes.
  * Both roles were at the same company, so they are grouped under it.
  */
 export const experience = {

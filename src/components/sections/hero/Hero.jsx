@@ -42,7 +42,7 @@ export function Hero() {
                 </Button>
               </Magnet>
               <Button href="#recruiter" variant="secondary" icon={ArrowUpRight}>
-                Choose a résumé
+                Choose a resume
               </Button>
             </div>
             <div className="mt-4 flex items-center gap-4">

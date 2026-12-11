@@ -5,7 +5,7 @@
  * This file is read at BUILD time by build/seo-plugin.js (in Node, not the
  * browser), so it must stay plain data with no browser-only APIs.
  *
- * Content follows the approved role-specific résumés. Do not add ratings, reviews,
+ * Content follows the approved role-specific resumes. Do not add ratings, reviews,
  * certifications, endorsements, addresses or other unverified claims.
  *
  * The public domain is NOT hard-coded: set VITE_SITE_URL at build time
@@ -21,10 +21,10 @@ export const seo = {
   siteName: name,
   language: 'en',
   locale: 'en_IN',
-  title: `${name} | Full Stack Software Engineer in Pune`,
+  title: `${name} | Full Stack Software Engineer in Indore`,
   // ~155 characters: fits in search result snippets without truncation.
   description:
-    'Full Stack Software Engineer in Pune, India with 2+ years building production web apps: REST APIs, JWT/RBAC auth, payment integrations and React interfaces.',
+    'Full Stack Software Engineer in Indore, Madhya Pradesh, India with 2+ years building production web apps: REST APIs, JWT/RBAC auth, payment integrations and React interfaces.',
   author: name,
   // Kept short and specific; search engines ignore stuffed keyword lists.
   keywords: [
@@ -36,7 +36,7 @@ export const seo = {
     'Node.js',
     'Express.js',
     'MongoDB',
-    'Pune',
+    'Indore',
   ],
   // Social preview image, served from /public. 1200×630 is the shared
   // recommendation for Facebook, LinkedIn, WhatsApp and X large cards.
@@ -54,7 +54,7 @@ export const seo = {
     description:
       'Full-stack developer with 2+ years of experience building and deploying web applications with MongoDB, Express.js, React.js and Node.js.',
     email: 'shabdasinha11@gmail.com',
-    homeLocation: 'Pune, Maharashtra, India',
+    homeLocation: 'Indore, Madhya Pradesh, India',
     alumniOf: education.entries.map((entry) => entry.institution),
     // Technologies listed on the resume.
     knowsAbout: [

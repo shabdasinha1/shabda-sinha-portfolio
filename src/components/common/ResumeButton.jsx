@@ -3,7 +3,7 @@ import { ArrowDown } from 'lucide-react';
 import { cn } from '../../utils/cn';
 
 /**
- * Opens the role-specific résumé hub. The 32px pill gets a
+ * Opens the role-specific resume hub. The 32px pill gets a
  * 44px tap area through `touch-target`.
  */
 export function ResumeButton({ className, onClick }) {
@@ -11,8 +11,8 @@ export function ResumeButton({ className, onClick }) {
     <a
       href="#recruiter"
       onClick={onClick}
-      aria-label="Résumé — choose a role-specific PDF"
-      title="Role-specific résumés"
+      aria-label="Resume — choose a role-specific PDF"
+      title="Role-specific resumes"
       className={cn(
         'group/resume touch-target relative inline-flex h-8 items-center gap-1.5 rounded-full bg-accent-button px-3.5',
         'text-[0.8125rem] font-medium text-[var(--accent-fg)] shadow-soft',
@@ -20,7 +20,7 @@ export function ResumeButton({ className, onClick }) {
         className,
       )}
     >
-      Résumé
+      Resume
       <ArrowDown
         aria-hidden="true"
         strokeWidth={2.25}

@@ -3,8 +3,8 @@ export const profile = {
   shortName: 'Shabda Sinha',
   initials: 'SS',
   role: 'Full Stack Software Engineer',
-  location: 'Pune, Maharashtra, India',
-  shortLocation: 'Pune, India',
+  location: 'Indore, Madhya Pradesh, India',
+  shortLocation: 'Indore, India',
   availability: 'Available immediately',
   email: 'shabdasinha11@gmail.com',
   resume: {

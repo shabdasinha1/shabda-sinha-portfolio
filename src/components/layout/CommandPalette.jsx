@@ -67,7 +67,7 @@ export function CommandPalette() {
             autoFocus
             type="search"
             aria-label="Search commands"
-            placeholder="Project, technology, résumé…"
+            placeholder="Project, technology, resume…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />

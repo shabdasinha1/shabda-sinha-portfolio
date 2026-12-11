@@ -13,5 +13,5 @@ export const contact = {
   description:
     "I'm open to full-time engineering roles, remote work and relocation. Email is the quickest way to reach me.",
   emailSubject: 'Hello Shabda, let us talk',
-  notes: ['Immediate joiner', 'Open to relocation', 'Pune, India'],
+  notes: ['Immediate joiner', 'Open to relocation', 'Indore, Madhya Pradesh, India'],
 };

@@ -13,10 +13,10 @@ export function Recruiter() {
     <Section id="recruiter" labelledBy="recruiter-title" tone="muted">
       <p className="folio-label">Recruiter hub</p>
       <h2 id="recruiter-title" className="chapter-heading">
-        Choose your résumé.
+        Choose your resume.
       </h2>
       <p className="text-muted">
-        Pune, India · 2+ years of experience · Available immediately for full-time, remote and relocation
+        Indore, Madhya Pradesh, India · 2+ years of experience · Available immediately for full-time, remote and relocation
         opportunities.
       </p>
       <div className="filter-row">

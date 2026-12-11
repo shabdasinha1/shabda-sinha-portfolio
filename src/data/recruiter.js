@@ -21,7 +21,7 @@ const records = [
     ['tradepulse', 'surveillance-analytics'],
   ],
 ];
-export const roles = records.map(([name, stem, summary, stack, projects], index) => {
+export const roles = records.map(([name, stem, summary, stack, projects]) => {
   const prefix = import.meta.env.BASE_URL + 'resumes/Shabda_Sinha_' + stem;
   return {
     name,
@@ -29,8 +29,8 @@ export const roles = records.map(([name, stem, summary, stack, projects], index)
     stack,
     projects,
     documents: [
-      { label: 'One-page résumé', pages: 1, href: prefix + '_One_Page.pdf' },
-      { label: 'Detailed résumé', pages: 2, href: prefix + (index === 0 ? '_Resume_V2.pdf' : '_Resume.pdf') },
+      { label: 'One-page resume', pages: 1, href: prefix + '_One_Page.pdf' },
+      { label: 'Detailed resume', pages: 2, href: prefix + '_Resume.pdf' },
     ],
   };
 });

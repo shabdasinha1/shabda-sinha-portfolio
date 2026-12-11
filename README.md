@@ -1,6 +1,6 @@
 # Shabda Kumar Sinha — Software Engineering Portfolio
 
-Full Stack Software Engineer based in Pune, India. I build React interfaces, Node.js services and standalone software. This portfolio covers seven professional projects, including an independently delivered offline assessment simulator and the frontend and service integrations for TradePulse AI.
+Full Stack Software Engineer based in Indore, Madhya Pradesh, India. I build React interfaces, Node.js services and standalone software. This portfolio covers seven professional projects, including an independently delivered offline assessment simulator and the frontend and service integrations for TradePulse AI.
 
 [Live portfolio](https://shabdasinha1.github.io/shabda-sinha-portfolio/) · [Recruiter hub](https://shabdasinha1.github.io/shabda-sinha-portfolio/#recruiter) · [Release testing](PORTFOLIO_TEST_REPORT.md)
 
@@ -36,7 +36,7 @@ More screenshots (desktop, tablet and mobile, both themes) are in
 - Project filters lead into seven case studies. The flagship studies pair a sticky illustration with scroll-linked explanations. On phones the material reads vertically. Both flagship previews include selectable sample views.
 - Six expertise areas link to project evidence. The architecture playground walks through five simplified workflows. The technology index supports category filters, search and project lookup.
 - The recruiter hub pairs each role with relevant projects and both approved PDFs. Each document has a browser preview and a download link. PDFs load on request.
-- Search with Ctrl+K or Cmd+K. The palette includes sections, projects, skills, résumés, contacts and theme switching. Native dialogs manage modal keyboard navigation. Escape closes them and restores focus.
+- Search with Ctrl+K or Cmd+K. The palette includes sections, projects, skills, resumes, contacts and theme switching. Native dialogs manage modal keyboard navigation. Escape closes them and restores focus.
 - The theme bootstrap, persistent preference, skip link, mobile navigation, contact clipboard action, progress indicator, technology marquee and contact ball pit remain part of the application.
 
 ## Motion and performance
@@ -52,7 +52,7 @@ Native scrolling drives Motion values, timeline progress and in-view effects. Po
 ├── design/                HTML sources for the social preview image, app icons and badge textures
 ├── .github/workflows/     deploy.yml: lint, build and publish to GitHub Pages
 ├── docs/screenshots/      Final screenshots used in this README
-├── public/                Static files copied as-is: résumé, icons, og-image, manifest, 404 styles
+├── public/                Static files copied as-is: resume, icons, og-image, manifest, 404 styles
 ├── src/
 │   ├── assets/images/     Portrait and the two badge textures (front and back)
 │   ├── components/
@@ -201,7 +201,7 @@ HTML instead (see [`build/seo-plugin.js`](build/seo-plugin.js)):
 | Page title, description, structured data | [`src/data/seo.js`](src/data/seo.js) |
 | Colours, shadows, spacing tokens | [`src/styles/tokens.css`](src/styles/tokens.css) |
 
-### Projects and résumés
+### Projects and resumes
 
 Edit `src/data/projects.js` for categories, role, contributions, outcome, stack and narrative scenes. Keep project IDs stable for case-study links. Add verified public links using `links: [{ label, href, type }]`. Confidential work uses original illustrative SVGs and synthetic data. Publish only authorized project imagery.
 
@@ -231,5 +231,5 @@ under MIT + Commons Clause; see [`src/components/reactbits/LICENSE.md`](src/comp
 
 ## License
 
-No open-source license has been chosen yet, so all rights are reserved. The résumé, portrait
+No open-source license has been chosen yet, so all rights are reserved. The resume, portrait
 and personal content are not licensed for reuse.
