@@ -30,8 +30,10 @@ export const seo = {
   keywords: [
     name,
     'Full Stack Software Engineer',
-    'React.js Frontend Engineer',
-    'Node.js Backend Engineer',
+    'Frontend Developer',
+    'Backend Developer',
+    'Next.js',
+    'TypeScript',
     'React.js',
     'Node.js',
     'Express.js',

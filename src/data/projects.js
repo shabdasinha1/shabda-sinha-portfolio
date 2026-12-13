@@ -36,7 +36,7 @@ export const projects = [
     category: 'Corridor intelligence · SaaS',
     role: 'Frontend engineering & API integration',
     tags: ['Frontend', 'SaaS', 'Analytics'],
-    stack: ['React.js', 'Redux Toolkit', 'TanStack Query', 'Axios', 'Recharts', 'Vite', 'REST APIs'],
+    stack: ['React.js', 'Next.js', 'TypeScript', 'Redux Toolkit', 'TanStack Query', 'Axios', 'Recharts', 'Vite', 'REST APIs'],
     problem:
       'Businesses evaluating trade corridors needed a consistent view of shipping costs, exchange rates, products and suppliers.',
     description:
@@ -50,7 +50,7 @@ export const projects = [
       },
       {
         title: 'Server state',
-        text: 'TanStack Query caches service responses and deduplicates requests. A shared Axios layer connects analytics, supplier and scheduler services.',
+        text: 'TanStack Query caches service responses and deduplicates requests. A shared Axios layer connects analytics, supplier and scheduler services. Next.js and TypeScript support rendering, SEO and type safety.',
       },
       {
         title: 'Intelligence views',
@@ -68,7 +68,7 @@ export const projects = [
     category: 'E-commerce · Content management',
     role: 'Full-stack engineering',
     tags: ['Full Stack', 'E-Commerce'],
-    stack: ['React.js', 'React Router', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'WebP'],
+    stack: ['React.js', 'Next.js', 'TypeScript', 'React Router', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'WebP'],
     problem: 'Store staff needed to update a growing fashion catalogue without editing hardcoded pages.',
     description: 'I connected storefront and protected admin routes to catalogue, gallery and category APIs.',
     outcome: 'Administrators can maintain a catalogue of 100+ products.',
@@ -79,7 +79,7 @@ export const projects = [
       },
       {
         title: 'Storefront delivery',
-        text: 'Search, filters and pagination support catalogue browsing. Route splitting, lazy loading and WebP images reduce unnecessary downloads.',
+        text: 'Search, filters and pagination support catalogue browsing. Next.js and TypeScript provide SEO-friendly rendering and maintainability, while route splitting, lazy loading and WebP images reduce unnecessary downloads.',
       },
     ],
   },
@@ -94,6 +94,7 @@ export const projects = [
       'Node.js',
       'Express.js',
       'MongoDB',
+      'Redis',
       'Razorpay',
       'Firebase',
       'Socket.IO',
@@ -110,7 +111,7 @@ export const projects = [
       },
       {
         title: 'Payment updates',
-        text: 'Socket.IO and WebSockets deliver payment-related updates. Firebase supports push notifications.',
+        text: 'Socket.IO and WebSockets deliver real-time payment updates, Redis caching reduces repeated work and Firebase supports push notifications.',
       },
     ],
   },

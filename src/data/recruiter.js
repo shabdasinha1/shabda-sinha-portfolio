@@ -1,24 +1,24 @@
 const records = [
   [
     'Full Stack Software Engineer',
-    'Full_Stack_Software_Engineer',
-    'I take ownership across the interface, API and data model, including independent delivery of standalone Windows software.',
-    ['React.js', 'Express.js', 'MongoDB'],
-    ['simulator', 'fortitude-fashion'],
+    'Full_Stack',
+    'I take features from requirements to deployment across React.js and Next.js interfaces, Node.js and Express.js APIs and MongoDB data.',
+    ['React.js', 'Next.js', 'Node.js'],
+    ['simulator', 'tradepulse'],
   ],
   [
-    'Node.js Backend Engineer',
-    'Node_JS_Backend_Engineer',
-    'I build authenticated services, payment integrations and consistent data workflows for production clients.',
-    ['Node.js', 'MongoDB', 'Socket.IO'],
-    ['qa-preneur', 'simulator'],
+    'Backend Developer',
+    'Backend_Developer',
+    'I build secure Node.js and Express.js APIs, MongoDB data models and payment and real-time integrations for production clients.',
+    ['Node.js', 'Express.js', 'JavaScript'],
+    ['simulator', 'qa-preneur'],
   ],
   [
-    'React.js Frontend Engineer',
-    'React_JS_Frontend_Engineer',
-    'I turn service data into responsive dashboards with shared filters, reusable components and cached requests.',
-    ['React.js', 'Redux Toolkit', 'TanStack Query'],
-    ['tradepulse', 'surveillance-analytics'],
+    'Frontend Developer',
+    'Frontend_Developer',
+    'I build responsive React.js and Next.js interfaces, interactive dashboards and reusable components with efficient API integrations.',
+    ['React.js', 'Next.js', 'TypeScript'],
+    ['tradepulse', 'fortitude-fashion'],
   ],
 ];
 export const roles = records.map(([name, stem, summary, stack, projects]) => {
@@ -28,8 +28,6 @@ export const roles = records.map(([name, stem, summary, stack, projects]) => {
     summary,
     stack,
     projects,
-    documents: [
-      { label: 'Resume', pages: 2, href: prefix + '_Resume.pdf' },
-    ],
+    documents: [{ label: 'Resume', pages: 1, href: prefix + '_Resume.pdf' }],
   };
 });

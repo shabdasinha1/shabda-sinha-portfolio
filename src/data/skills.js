@@ -1,7 +1,8 @@
 export const skillCategories = {
-  Languages: ['JavaScript', 'SQL', 'HTML5', 'CSS3'],
+  Languages: ['JavaScript (ES6+)', 'TypeScript', 'SQL', 'HTML5', 'CSS3'],
   Frontend: [
     'React.js',
+    'Next.js',
     'React Hooks',
     'Redux Toolkit',
     'React Context API',
@@ -39,6 +40,7 @@ export const skillCategories = {
     'MongoDB',
     'Mongoose',
     'MySQL',
+    'Redis',
     'Schema design',
     'Indexing',
     'Database relationships',
@@ -46,7 +48,8 @@ export const skillCategories = {
     'Transactions',
     'Query optimization',
   ],
-  'Cloud & integration': ['AWS S3', 'AWS EC2', 'Pre-signed URLs', 'Firebase', 'Razorpay', 'Easebuzz'],
+  'Cloud & DevOps': ['AWS S3', 'AWS EC2', 'Pre-signed URLs', 'Docker', 'CI/CD'],
+  Integrations: ['Firebase', 'Razorpay', 'Easebuzz', 'Postman'],
   Performance: [
     'Lazy loading',
     'Code splitting',
@@ -67,4 +70,5 @@ export const skillCategories = {
     'Technical documentation',
     'Production deployment',
   ],
+  'AI-assisted development': ['Cursor', 'Claude', 'ChatGPT'],
 };
