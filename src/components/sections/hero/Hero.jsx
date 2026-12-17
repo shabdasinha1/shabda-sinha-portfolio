@@ -32,8 +32,8 @@ export function Hero() {
             </h1>
             <h2 className="hero-role">{profile.role}</h2>
             <p className="mt-2 max-w-lg text-muted">
-              2+ years building React interfaces, secure APIs and offline software. From the first client
-              conversation to production.
+              I’ve spent 2+ years building MERN stack applications, from React dashboards and Next.js
+              storefronts to secure Node.js APIs.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Magnet>

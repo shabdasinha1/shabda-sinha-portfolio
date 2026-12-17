@@ -17,7 +17,7 @@ export const hero = {
   rotatingTitles: ['React.js interfaces', 'Node.js services', 'Production software'],
   stats: [
     { value: '2+', label: 'Years in development' },
-    { value: '8+', label: 'Production applications' },
+    { value: '8+', label: 'React frontends shipped' },
     { value: '100+', label: 'REST APIs delivered' },
     { value: '2', label: 'Developers mentored' },
     { value: '100+', label: 'Students trained' },

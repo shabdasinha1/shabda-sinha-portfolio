@@ -24,7 +24,7 @@ export const seo = {
   title: `${name} | Full Stack Software Engineer in Indore`,
   // ~155 characters: fits in search result snippets without truncation.
   description:
-    'Full Stack Software Engineer in Indore, Madhya Pradesh, India with 2+ years building production web apps: REST APIs, JWT/RBAC auth, payment integrations and React interfaces.',
+    'Shabda Kumar Sinha is a full stack software engineer in Indore with 2+ years of MERN stack experience, 8+ React frontends shipped and 100+ secure REST APIs built.',
   author: name,
   // Kept short and specific; search engines ignore stuffed keyword lists.
   keywords: [
@@ -61,12 +61,16 @@ export const seo = {
     // Technologies listed on the resume.
     knowsAbout: [
       'JavaScript',
+      'TypeScript',
+      'Next.js',
       'React.js',
       'Redux Toolkit',
       'Node.js',
       'Express.js',
       'MongoDB',
       'MySQL',
+      'PostgreSQL',
+      'Redis',
       'RESTful APIs',
       'JWT authentication',
       'Role-based access control',

@@ -2,9 +2,10 @@ const records = [
   [
     'Full Stack Software Engineer',
     'Full_Stack',
-    'I take features from requirements to deployment across React.js and Next.js interfaces, Node.js and Express.js APIs and MongoDB data.',
-    ['React.js', 'Next.js', 'Node.js'],
-    ['simulator', 'tradepulse'],
+    'I shipped 8+ React frontends and built 100+ secure REST APIs. My work spans SaaS, e-commerce, analytics and offline training for the defence sector.',
+    ['React.js', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'MongoDB'],
+    ['simulator', 'tradepulse', 'qa-preneur', 'fortitude-fashion'],
+    2,
   ],
   [
     'Backend Developer',
@@ -21,13 +22,13 @@ const records = [
     ['tradepulse', 'fortitude-fashion'],
   ],
 ];
-export const roles = records.map(([name, stem, summary, stack, projects]) => {
+export const roles = records.map(([name, stem, summary, stack, projects, pages = 1]) => {
   const prefix = import.meta.env.BASE_URL + 'resumes/Shabda_Sinha_' + stem;
   return {
     name,
     summary,
     stack,
     projects,
-    documents: [{ label: 'Resume', pages: 1, href: prefix + '_Resume.pdf' }],
+    documents: [{ label: 'Resume', pages, href: prefix + '_Resume.pdf' }],
   };
 });

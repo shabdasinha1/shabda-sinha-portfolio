@@ -10,7 +10,7 @@ export const projects = [
       'A defence-sector client needed repeatable cybersecurity assessments on a Windows system without internet access.',
     description:
       'I took the application from client requirements through architecture, implementation, automated logic tests and local deployment on Windows.',
-    outcome: 'Delivered a complete standalone training and assessment application.',
+    outcome: 'The simulator runs entirely offline and automatically scores each randomized assessment.',
     scenes: [
       {
         title: 'Candidate interface',
@@ -40,7 +40,7 @@ export const projects = [
     problem:
       'Businesses evaluating trade corridors needed a consistent view of shipping costs, exchange rates, products and suppliers.',
     description:
-      'I developed the React dashboards, shared filtering model and client-side integrations across independently deployed services.',
+      'I built interactive Recharts dashboards that combine data from distributed services and share filters through Redux Toolkit.',
     outcome:
       'Delivered connected analytics and administrative workflows and contributed to the handover of an 18-repository system.',
     scenes: [
@@ -70,8 +70,8 @@ export const projects = [
     tags: ['Full Stack', 'E-Commerce'],
     stack: ['React.js', 'Next.js', 'TypeScript', 'React Router', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'WebP'],
     problem: 'Store staff needed to update a growing fashion catalogue without editing hardcoded pages.',
-    description: 'I connected storefront and protected admin routes to catalogue, gallery and category APIs.',
-    outcome: 'Administrators can maintain a catalogue of 100+ products.',
+    description: 'I built a responsive storefront and a JWT-protected admin portal for managing products and inventory.',
+    outcome: 'Staff can search, browse and update 100+ products without developer help.',
     scenes: [
       {
         title: 'Catalogue model',
@@ -102,8 +102,8 @@ export const projects = [
     ],
     problem:
       'An admin dashboard and consumer mobile app needed consistent authentication, payments and notifications.',
-    description: 'I developed validated APIs and reusable services for both clients.',
-    outcome: 'A unified API supports Razorpay payments across client workflows.',
+    description: 'I built the Node.js backend and secure REST APIs for the admin panel and mobile app.',
+    outcome: 'Both apps use one Razorpay payment API and receive live status updates through Socket.IO.',
     scenes: [
       {
         title: 'Shared services',
